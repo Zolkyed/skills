@@ -17,6 +17,7 @@
 | `yq` | Process YAML like `jq` does JSON | n/a |
 | `xmlstarlet` | Query, edit and validate XML files | n/a |
 | `sqlite3` | Query and inspect SQLite databases | n/a |
+| `sqlite-utils` | Create and query SQLite databases from JSON, CSV and JSONL | n/a |
 
 ## Files and documents
 
@@ -112,6 +113,7 @@
 |---|---|---|
 | `curl` | Make HTTP requests and test APIs from the shell | n/a |
 | `wget` | Download files and mirror sites from the shell | n/a |
+| `aria2` | Download files with segmented connections and resume | `wget` for large downloads |
 | `grpcurl` | Call gRPC services and list their methods from the shell | n/a |
 | `openssl` | Inspect certificates, test TLS connections, generate keys and hashes | n/a |
 | `mitmproxy` | Intercept, inspect and replay HTTP and HTTPS traffic from the command line | n/a |
